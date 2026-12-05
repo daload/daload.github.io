@@ -3,7 +3,7 @@
   color-scheme: light;
   --base: #fbfcf8; --panel: #f0f1eb; --ink: #1c2119; --muted: #4c5546;
   --line: #c9cfc1; --hot: #365417; --active: #d6f563;
-  --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 body { margin: 0; background: var(--base); color: var(--ink); font: 1rem/1.55 system-ui, sans-serif; }
 a { color: inherit; text-decoration: none; }
