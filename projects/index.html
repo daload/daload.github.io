@@ -1,48 +1,93 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>David Lopez - Projects</title>
-  <link rel="icon" type="image/svg+xml" sizes="any" href="../favicon.svg">
-  <link rel="stylesheet" href="../css/side-index.css">
+  <title>Projects — David Lopez</title>
+  <meta name="description" content="Personal projects by David Lopez: Time Counter, react-native-csrng and Daload Design.">
+  <meta name="theme-color" content="#f1f4f7">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=2">
+  <link rel="preload" href="../fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/lumen.css">
+  <script>try{if(localStorage.getItem('pf-theme')==='dark')document.documentElement.dataset.theme='dark';}catch(e){}</script>
+  <script src="../js/lumen.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
-  <div class="wrap side-index">
-    <aside class="index-rail">
-      <a class="brand" href="../" aria-label="daload."><img src="../d.svg" alt="">aload<span></span></a>
-      <nav aria-label="Portfolio pages">
-        <a href="../"><span aria-hidden="true">01</span>Home</a>
-        <a href="../about/"><span aria-hidden="true">02</span>About</a>
-        <a href="./" aria-current="page"><span aria-hidden="true">03</span>Personal Projects</a>
-        <a href="../contact/"><span aria-hidden="true">04</span>Contact</a>
-      </nav>
-    </aside>
-    <main class="index-sheet" id="content" tabindex="-1">
-      <h1>Personal Projects</h1>
-      <p class="index-copy">“Do. Or do not. There is no try.” — Yoda,</p>
-      <a class="index-project" href="https://play.google.com/store/apps/details?id=com.daload.timecounter&amp;hl=en">
-        <img class="index-app-image" src="../images/timeCounter.jpeg" alt="">
-        <div><h2>Time Counter</h2><p>Time tracker for past &amp; future dates</p></div>
-        <span aria-hidden="true">&nearr;</span>
-      </a>
-      <a class="index-project" href="https://www.npmjs.com/package/react-native-csrng">
-        <img src="../images/rncsrng.png" alt="">
-        <div><h2>react-native-csrng</h2><p>Crypto secure React Native RNG library</p></div>
-        <span aria-hidden="true">&nearr;</span>
-      </a>
-      <a class="index-project" href="https://github.com/daload/daload-design">
-        <img src="../images/daload-design.png" alt="">
-        <div><h2>Daload Design</h2><p>Modular Agent Skills suite for software product design</p></div>
-        <span aria-hidden="true">&nearr;</span>
-      </a>
-      <footer class="index-socials index-footer">
-        <a href="https://www.linkedin.com/in/david-l-adell/">LinkedIn <span aria-hidden="true">&nearr;</span></a>
-        <a href="https://github.com/daload">GitHub <span aria-hidden="true">&nearr;</span></a>
-        <a href="https://www.instagram.com/daload.27/">Instagram <span aria-hidden="true">&nearr;</span></a>
-      </footer>
-    </main>
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-a"></span><span class="blob blob-b"></span><span class="blob blob-c"></span><span class="blob blob-d"></span><span class="blob blob-e"></span>
   </div>
+  <header class="masthead">
+    <div class="nav-shell glass">
+      <a class="brand" href="../" aria-label="David Lopez — home">
+        <span class="brand-orb"><svg class="icon" viewBox="11 11 78 78" aria-hidden="true" focusable="false"><g transform="translate(486.254303,190.289192)" fill="none" stroke="currentColor" stroke-width="13.2292" stroke-linejoin="round" stroke-linecap="round"><path d="m -445.92418,-153.35876 a 19.480896,19.480913 0 0 0 -19.48082,19.48083 19.480896,19.480913 0 0 0 19.48082,19.48117 h 19.48083 v -19.48117 a 19.480896,19.480913 0 0 0 0,-3.1e-4 19.480896,19.480913 0 0 0 -19.48083,-19.48052 z"/><path d="m -426.44335,-114.39676 v -51.7944"/></g><circle cx="78.472037" cy="75.223065" r="7.2839632" fill="currentColor"/></svg></span>
+        <span><span class="brand-name">David Lopez<span class="grad-text">.</span></span><span class="brand-tag">Software engineer / BCN</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="../">Home</a>
+        <a href="../about/">About</a>
+        <a href="./" aria-current="page">Projects</a>
+        <a href="../contact/">Contact</a>
+      </nav>
+      <button class="theme-btn" type="button" data-theme-toggle data-light-label="DARK" data-dark-label="LIGHT"><span class="theme-orb" aria-hidden="true"></span><span data-theme-label>DARK</span></button>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <header class="shell page-head">
+      <p class="eyebrow reveal">Personal projects</p>
+      <h1 class="reveal">Projects<span class="grad-text">.</span></h1>
+      <p class="page-lede reveal" data-delay="1">A modular Agent Skills suite for software product design, a React Native library on npm, and a time tracker on Google Play.</p>
+    </header>
+
+    <div class="shell page-panel-section">
+      <div class="showcase-list">
+      <article class="showcase glass reveal" aria-labelledby="project-2">
+        <figure class="showcase-media"><img src="../images/daload-design.png" alt="Contents page for the Daload Design skills suite" width="1325" height="994" loading="lazy"></figure>
+        <div class="showcase-content">
+          <div class="showcase-top"><span>Agent Skills suite</span><span>GitHub</span></div>
+          <h2 id="project-2">Daload Design</h2>
+          <p class="showcase-desc">Modular Agent Skills suite for software product design.</p>
+          <a class="btn btn-grad" href="https://github.com/daload/daload-design">View on GitHub <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="showcase glass reveal" aria-labelledby="project-1">
+        <figure class="showcase-media"><img src="../images/rncsrng.png" alt="Documentation page for the react-native-csrng library" width="1325" height="994" loading="lazy"></figure>
+        <div class="showcase-content">
+          <div class="showcase-top"><span>React Native library</span><span>npm</span></div>
+          <h2 id="project-1">react-native-csrng</h2>
+          <p class="showcase-desc">Crypto secure React Native RNG library.</p>
+          <a class="btn btn-grad" href="https://www.npmjs.com/package/react-native-csrng">View on npm <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="showcase glass reveal" aria-labelledby="project-0">
+        <figure class="showcase-media"><img src="../images/timeCounter.jpeg" alt="Time Counter app displayed on a phone" width="3200" height="2400"></figure>
+        <div class="showcase-content">
+          <div class="showcase-top"><span>Mobile app</span><span>Google Play</span></div>
+          <h2 id="project-0">Time Counter</h2>
+          <p class="showcase-desc">Time tracker for past &amp; future dates.</p>
+          <a class="btn btn-grad" href="https://play.google.com/store/apps/details?id=com.daload.timecounter&hl=en">View on Google Play <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      </div>
+    </div>
+    <section class="cta-section shell" aria-labelledby="cta-title">
+      <div class="cta-panel glass reveal">
+        <div class="cta-inner">
+          <p class="eyebrow">Next</p>
+          <h2 id="cta-title">Let’s<br><span class="grad-text">talk.</span></h2>
+          <div class="actions"><a class="btn btn-grad" href="../contact/">Contact me <span class="arrow" aria-hidden="true">↗</span></a><a class="btn btn-glass" href="../about/">About me <span class="arrow" aria-hidden="true">→</span></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="shell foot-shell">
+      <a class="foot-brand" href="../" aria-label="David Lopez — home"><span class="brand-orb"><svg class="icon" viewBox="11 11 78 78" aria-hidden="true" focusable="false"><g transform="translate(486.254303,190.289192)" fill="none" stroke="currentColor" stroke-width="13.2292" stroke-linejoin="round" stroke-linecap="round"><path d="m -445.92418,-153.35876 a 19.480896,19.480913 0 0 0 -19.48082,19.48083 19.480896,19.480913 0 0 0 19.48082,19.48117 h 19.48083 v -19.48117 a 19.480896,19.480913 0 0 0 0,-3.1e-4 19.480896,19.480913 0 0 0 -19.48083,-19.48052 z"/><path d="m -426.44335,-114.39676 v -51.7944"/></g><circle cx="78.472037" cy="75.223065" r="7.2839632" fill="currentColor"/></svg></span><span>David Lopez<span class="grad-text">.</span></span></a>
+      <div class="foot-links"><a href="https://www.linkedin.com/in/david-l-adell/">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/daload">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/daload.27/">Instagram <span aria-hidden="true">↗</span></a><a href="mailto:david.l.adell11@gmail.com">Email <span aria-hidden="true">↗</span></a></div>
+      <div class="foot-copy"><span>© <span data-year>2026</span> David Lopez</span><span>Barcelona, Spain</span></div>
+    </div>
+  </footer>
 </body>
 </html>
