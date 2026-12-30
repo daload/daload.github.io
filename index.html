@@ -1,35 +1,135 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>David Lopez - Home</title>
-  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg">
-  <link rel="stylesheet" href="css/side-index.css">
+  <title>David Lopez — Software Engineer &amp; Mobile Developer</title>
+  <meta name="description" content="Portfolio of David Lopez, Software Engineer and Mobile Developer based in Barcelona. Projects, experience, skills and contact.">
+  <meta name="theme-color" content="#f1f4f7">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+  <link rel="preload" href="fonts/space-grotesk-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/lumen.css">
+  <script>try{if(localStorage.getItem('pf-theme')==='dark')document.documentElement.dataset.theme='dark';}catch(e){}</script>
+  <script src="js/lumen.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
-  <div class="wrap side-index">
-    <aside class="index-rail">
-      <a class="brand" href="./" aria-label="daload."><img src="d.svg" alt="">aload<span></span></a>
-      <nav aria-label="Portfolio pages">
-        <a href="./" aria-current="page"><span aria-hidden="true">01</span>Home</a>
-        <a href="about/"><span aria-hidden="true">02</span>About</a>
-        <a href="projects/"><span aria-hidden="true">03</span>Personal Projects</a>
-        <a href="contact/"><span aria-hidden="true">04</span>Contact</a>
-      </nav>
-    </aside>
-    <main class="index-sheet index-home" id="content" tabindex="-1">
-      <p class="label">Hello I'm</p>
-      <h1>David Lopez</h1>
-      <img class="index-portrait" src="images/author.png" alt="" width="564" height="564">
-      <p class="index-copy">I’m a Software Engineer and Mobile Developer who turns ideas into reliable, well-built digital tools with clean code and solid architecture.</p>
-      <footer class="index-socials index-footer">
-        <a href="https://www.linkedin.com/in/david-l-adell/">LinkedIn <span aria-hidden="true">&nearr;</span></a>
-        <a href="https://github.com/daload">GitHub <span aria-hidden="true">&nearr;</span></a>
-        <a href="https://www.instagram.com/daload.27/">Instagram <span aria-hidden="true">&nearr;</span></a>
-      </footer>
-    </main>
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-a"></span><span class="blob blob-b"></span><span class="blob blob-c"></span><span class="blob blob-d"></span><span class="blob blob-e"></span>
   </div>
+  <header class="masthead">
+    <div class="nav-shell glass">
+      <a class="brand" href="./" aria-label="David Lopez — home">
+        <span class="brand-orb"><svg class="icon" viewBox="11 11 78 78" aria-hidden="true" focusable="false"><g transform="translate(486.254303,190.289192)" fill="none" stroke="currentColor" stroke-width="13.2292" stroke-linejoin="round" stroke-linecap="round"><path d="m -445.92418,-153.35876 a 19.480896,19.480913 0 0 0 -19.48082,19.48083 19.480896,19.480913 0 0 0 19.48082,19.48117 h 19.48083 v -19.48117 a 19.480896,19.480913 0 0 0 0,-3.1e-4 19.480896,19.480913 0 0 0 -19.48083,-19.48052 z"/><path d="m -426.44335,-114.39676 v -51.7944"/></g><circle cx="78.472037" cy="75.223065" r="7.2839632" fill="currentColor"/></svg></span>
+        <span><span class="brand-name">David Lopez<span class="grad-text">.</span></span><span class="brand-tag">Software engineer / BCN</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="./" aria-current="page">Home</a>
+        <a href="about/">About</a>
+        <a href="projects/">Projects</a>
+        <a href="contact/">Contact</a>
+      </nav>
+      <button class="theme-btn" type="button" data-theme-toggle data-light-label="DARK" data-dark-label="LIGHT"><span class="theme-orb" aria-hidden="true"></span><span data-theme-label>DARK</span></button>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Software engineer / Mobile developer</p>
+          <h1 id="hero-title" class="reveal"><span class="line">Software</span><span class="line">engineer</span><span class="line amp grad-text">&amp;</span><span class="line grad-text">mobile</span><span class="line grad-text">developer.</span></h1>
+          <p class="hero-lede reveal" data-delay="1"><strong>I’m David Lopez.</strong> I turn ideas into reliable, well-built digital tools with clean code and solid architecture.</p>
+          <div class="actions reveal" data-delay="2">
+            <a class="btn btn-grad" href="#work">Explore selected work <span class="arrow" aria-hidden="true">↓</span></a>
+            <a class="btn btn-glass" href="contact/">Get in touch <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="orb-stage reveal" data-delay="1">
+          <div class="orb-ring" aria-hidden="true"></div>
+          <div class="orb-core"><img src="images/author.png" alt="Portrait of David Lopez" width="564" height="564"></div>
+          <span class="orb-dot orb-dot-a" aria-hidden="true"></span>
+          <span class="orb-dot orb-dot-b" aria-hidden="true"></span>
+          <span class="float-chip float-chip-a">Solid architecture</span>
+          <span class="float-chip float-chip-b">Clean code</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="shell">
+      <dl class="fact-rail glass reveal"><div class="fact"><dt>Based in</dt><dd>Barcelona, Spain</dd></div><div class="fact"><dt>Building software</dt><dd>Since 2021</dd></div><div class="fact"><dt>Currently</dt><dd>Software Engineer at Webfleet Solutions</dd></div><div class="fact"><dt>Focus</dt><dd>Full-stack · Mobile · Architecture</dd></div></dl>
+    </div>
+
+    <section class="section shell" id="work" aria-labelledby="work-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow reveal">Selected work</p>
+          <h2 id="work-title" class="reveal">Personal projects.</h2>
+        </div>
+        <p class="section-note reveal" data-delay="1">Three projects. Each one links to where it lives.</p>
+      </div>
+      <div class="work-grid">
+        <a class="work-card glass reveal" data-tilt data-delay="0" href="https://github.com/daload/daload-design">
+          <figure class="work-media"><img src="images/daload-design.png" alt="Contents page for the Daload Design skills suite" width="1325" height="994" loading="lazy"></figure>
+          <div class="work-body">
+            <div class="work-meta"><span>Agent Skills suite</span><span>GitHub</span></div>
+            <h3>Daload Design</h3>
+            <p>Modular Agent Skills suite for software product design.</p>
+            <div class="work-foot"><span>View on GitHub</span><span class="arrow-orb" aria-hidden="true">↗</span></div>
+          </div>
+        </a>
+        <a class="work-card glass reveal" data-tilt data-delay="1" href="https://www.npmjs.com/package/react-native-csrng">
+          <figure class="work-media"><img src="images/rncsrng.png" alt="Documentation page for the react-native-csrng library" width="1325" height="994" loading="lazy"></figure>
+          <div class="work-body">
+            <div class="work-meta"><span>React Native library</span><span>npm</span></div>
+            <h3>react-native-csrng</h3>
+            <p>Crypto secure React Native RNG library.</p>
+            <div class="work-foot"><span>View on npm</span><span class="arrow-orb" aria-hidden="true">↗</span></div>
+          </div>
+        </a>
+        <a class="work-card glass reveal" data-tilt data-delay="2" href="https://play.google.com/store/apps/details?id=com.daload.timecounter&hl=en">
+          <figure class="work-media"><img src="images/timeCounter.jpeg" alt="Time Counter app displayed on a phone" width="3200" height="2400"></figure>
+          <div class="work-body">
+            <div class="work-meta"><span>Mobile app</span><span>Google Play</span></div>
+            <h3>Time Counter</h3>
+            <p>Time tracker for past &amp; future dates.</p>
+            <div class="work-foot"><span>View on Google Play</span><span class="arrow-orb" aria-hidden="true">↗</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section shell" aria-labelledby="about-title">
+      <div class="about-panel glass">
+        <div class="reveal">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Software engineering, <span class="grad-text">since 2021.</span></h2>
+          <p class="about-copy"><strong>At Webfleet Solutions,</strong> I build and maintain full-stack features and lead technical work on a critical application. As an AI Ambassador, I help teams evaluate AI tools and decide where to use them.</p>
+          <a class="btn btn-glass" href="about/">More about my experience <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <figure class="about-photo reveal" data-delay="1">
+          <img src="images/author_2.jpeg" alt="David Lopez outdoors in sunlight" width="1325" height="994" loading="lazy">
+          <figcaption><span>Fig. 02</span><span>David Lopez</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="cta-section shell" aria-labelledby="cta-title">
+      <div class="cta-panel glass reveal">
+        <div class="cta-inner">
+          <p class="eyebrow">Contact</p>
+          <h2 id="cta-title">Start a<br><span class="grad-text">conversation.</span></h2>
+          <div class="actions"><a class="btn btn-grad" href="contact/">Contact me <span class="arrow" aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="shell foot-shell">
+      <a class="foot-brand" href="./" aria-label="David Lopez — home"><span class="brand-orb"><svg class="icon" viewBox="11 11 78 78" aria-hidden="true" focusable="false"><g transform="translate(486.254303,190.289192)" fill="none" stroke="currentColor" stroke-width="13.2292" stroke-linejoin="round" stroke-linecap="round"><path d="m -445.92418,-153.35876 a 19.480896,19.480913 0 0 0 -19.48082,19.48083 19.480896,19.480913 0 0 0 19.48082,19.48117 h 19.48083 v -19.48117 a 19.480896,19.480913 0 0 0 0,-3.1e-4 19.480896,19.480913 0 0 0 -19.48083,-19.48052 z"/><path d="m -426.44335,-114.39676 v -51.7944"/></g><circle cx="78.472037" cy="75.223065" r="7.2839632" fill="currentColor"/></svg></span><span>David Lopez<span class="grad-text">.</span></span></a>
+      <div class="foot-links"><a href="https://www.linkedin.com/in/david-l-adell/">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/daload">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/daload.27/">Instagram <span aria-hidden="true">↗</span></a><a href="mailto:david.l.adell11@gmail.com">Email <span aria-hidden="true">↗</span></a></div>
+      <div class="foot-copy"><span>© <span data-year>2026</span> David Lopez</span><span>Barcelona, Spain</span></div>
+    </div>
+  </footer>
 </body>
 </html>
