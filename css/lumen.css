@@ -576,9 +576,28 @@ h3 {
 }
 
 .btn .arrow {
-  font-family: var(--mono);
-  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
   transition: transform 0.2s var(--ease);
+}
+
+.arrow-icon {
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.btn .arrow-right {
+  rotate: 45deg;
+}
+
+.btn .arrow-down {
+  rotate: 135deg;
 }
 
 .btn:hover .arrow {
@@ -938,7 +957,6 @@ h3 {
   border-radius: 50%;
   background: var(--grad-button);
   color: #0a0c22;
-  font: 500 1.15rem/1 var(--mono);
   box-shadow: 0 8px 22px rgba(82, 97, 255, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.6);
   transition: transform 0.25s var(--ease);
 }
