@@ -965,6 +965,12 @@ h3 {
   transform: rotate(45deg) scale(1.06);
 }
 
+.work-more {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: clamp(18px, 2.4vw, 30px);
+}
+
 /* About panel ------------------------------------------------------------- */
 
 .about-panel {
@@ -1970,6 +1976,10 @@ h3 {
 
   .section-note {
     justify-self: start;
+  }
+
+  .work-more {
+    justify-content: flex-start;
   }
 
   .work-card {
